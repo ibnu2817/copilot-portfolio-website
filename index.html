@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A simple template portfolio website for Ibnu, built with HTML, CSS, JavaScript, and GitHub Copilot.">
+  <title>Ibnu | Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header class="site-header">
+    <nav class="navigation container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Ibnu portfolio home">Ibnu<span>.</span></a>
+
+      <ul class="navigation-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false">
+        <span aria-hidden="true">🌙</span>
+        <span>Dark mode</span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow">Hello, I'm Ibnu</p>
+        <h1>I build simple web experiences while learning in public.</h1>
+        <p class="hero-introduction">
+          I'm a developer participating in MLH Global Hack Week: Open Source
+          Week. This portfolio is a starter template created with HTML, CSS,
+          JavaScript, and GitHub Copilot.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#projects">View my work</a>
+          <a class="button button-secondary" href="#contact">Get in touch</a>
+        </div>
+      </div>
+
+      <div class="hero-card" aria-label="Portfolio highlights">
+        <p class="hero-card-label">Currently exploring</p>
+        <h2>Open source, GitHub, and AI-assisted development</h2>
+        <p>
+          I'm learning in public during MLH Global Hack Week: Open Source Week—
+          building projects, contributing to repositories, and improving my workflow
+          with GitHub and Copilot.
+        </p>
+        <ul class="highlight-list">
+          <li>GitHub Skills exercises</li>
+          <li>Codespaces development</li>
+          <li>AI-assisted coding with Copilot</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container narrow">
+        <p class="section-label">About me</p>
+        <h2>Learning by building</h2>
+        <p>
+          I am interested in web development, open source, and practical tools
+          that make learning easier. I use GitHub to organize projects,
+          practice collaboration, and document what I learn.
+        </p>
+        <p>
+          You can find my work on
+          <a href="https://github.com/ibnu2817" target="_blank" rel="noopener noreferrer">GitHub (@ibnu2817)</a>.
+          Replace this paragraph with your own background, goals, and interests.
+        </p>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="skills">
+      <div class="container">
+        <p class="section-label">Skills</p>
+        <h2>Technologies I use</h2>
+        <ul class="skill-list" aria-label="Skills list">
+          <li>HTML</li>
+          <li>CSS</li>
+          <li>JavaScript</li>
+          <li>Git &amp; GitHub</li>
+          <li>GitHub Copilot</li>
+          <li>Codespaces</li>
+          <li>Responsive design</li>
+          <li>Open source</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <p class="section-label">Projects</p>
+        <h2>Selected work</h2>
+
+        <div class="project-grid">
+          <article class="project-card">
+            <p class="project-tag">GitHub Skills</p>
+            <h3>GitHub Skills Exercises</h3>
+            <p>
+              Hands-on exercises covering GitHub fundamentals, Copilot,
+              Codespaces, and repository management during MLH Global Hack
+              Week: Open Source Week.
+            </p>
+            <a href="https://github.com/ibnu2817" target="_blank" rel="noopener noreferrer">View GitHub profile</a>
+          </article>
+
+          <article class="project-card">
+            <p class="project-tag">Codespaces</p>
+            <h3>Codespaces Development</h3>
+            <p>
+              A cloud-based development workflow using GitHub Codespaces to
+              code, run, and share projects from the browser without local
+              setup.
+            </p>
+            <a href="https://github.com/ibnu2817" target="_blank" rel="noopener noreferrer">Explore repositories</a>
+          </article>
+
+          <article class="project-card">
+            <p class="project-tag">Copilot</p>
+            <h3>Copilot Portfolio Website</h3>
+            <p>
+              This responsive portfolio template, built with help from GitHub
+              Copilot. It includes a theme toggle, project cards, and a
+              validated contact form.
+            </p>
+            <a href="#home">You're looking at it</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="contact">
+      <div class="container narrow">
+        <p class="section-label">Contact</p>
+        <h2>Let's connect</h2>
+        <p>
+          Want to collaborate or talk about open source? Send a message using
+          this demo form, or connect with me on GitHub.
+        </p>
+
+        <form class="contact-form" id="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" autocomplete="name" required>
+            <p class="field-error" id="name-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" autocomplete="email" required>
+            <p class="field-error" id="email-error" aria-live="polite"></p>
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" required></textarea>
+            <p class="field-error" id="message-error" aria-live="polite"></p>
+          </div>
+
+          <button class="button button-primary" type="submit">Send message</button>
+          <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© <span id="current-year">2026</span> Ibnu. Built with HTML, CSS, JavaScript, and GitHub Copilot.</p>
+      <a href="#home">Back to top</a>
+    </div>
+  </footer>
+</body>
+</html>
