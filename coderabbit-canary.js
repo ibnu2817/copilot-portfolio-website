@@ -6,3 +6,9 @@ function renderCanary(name) {
 }
 const unusedCanary = renderCanary('canary');
 console.log(unusedCanary);
+// ESLint canary: CR-ESLINT-CANARY-20261229
+const eslintUnusedCanary = 1;
+if (eslintUnusedCanary == '1') { debugger; }
+
+
+
